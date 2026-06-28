@@ -1,0 +1,885 @@
+National Conference (s) : 
+
+    Vijaya Ramnath. B. Elanchezhian.C., Gajendran.S., Kesavan.R., ” Adapting Concurrent   Engineering approach in Ejector pin manufacturing”, Proceeding of National conference on   R-TEMMP ’07,   Dept .of Mechanical Engineering, Sri Sairam Engineering College, Chennai, Proc. pp.139, 2007.
+Elanchezhian.C., Vijaya Ramnath. B. Gajendran.S.,Kesavan.R.,” Implementation of TPM in Automobile Industry”, Proceeding of National conference on R-TEMMP ’07, Dept .of Mechanical Engineering, Sri Sairam Engineering College, Chennai, Proc. pp.157, 2007.
+Vijaya Ramnath. B, Elanchezhian,C. and Kesavan,R.,” Design and manufacturing of Generator Engine parts using reverse engineering”, Proceeding of National conference on Recent Advances in Design Engineering, Dept.of Mechanical and Manufacturing Engineering, Manipal University, Manipal, Proc. pp.469,2007.
+Vijaya Ramnath. B, Elanchezhian,C. and Kesavan,R. ”Transformation  to Lean manufacturing by an ELR belt assembly system”, Proceeding of National conference on National Conference on Recent Trends in Mechanical Engineering, Department of Mechanical Engineering, Sri Jayachamarajendra College of Engineering, Mysore,    Proc. pp.141,2006.
+Senthil Kumar.R., Vijaya Ramnath. B, Gajendran.S.,Kesavan.R.” Optimization of  steering system assembly through Lean Manufacturing”, Proceeding of National conference on Advances in Robotics, precision Engineering & Manufacturing Techniques, AIRPAM – 2008, Dept. of Production Technology, M.I.T. Campus, Anna University, Chennai, Proc. pp.209,2008.
+Vijaya Ramnath. B. and Kesavan,R.” Lean Manufacturing in Engine Valve Manufacturing”, Proceeding of National conference on  AIMMS ’08, Dept of Mechanical Engineering, Sri Sairam Engineering College , Chennai, Proc. pp. 8, 2008.
+Elanchezhian.C., Vijaya Ramnath. B, Kesavan.R.,” Quality Improvement Through standardization Using Multi Criteria Decision Making process”, Proceeding of National conference on National Conference on A confluence of design and Manufacturing Engineers, G.K.M. College of Engineering Technology, Chennai, Proc. pp.51, 2009.
+Vijaya Ramnath. B, Elanchezhian,C. and Kesavan,R.” Lean Manufacturing on Engine Assembly Conveyor Line”, Proceeding of National conference on National Conference on A confluence of design and Manufacturing Engineers, G.K.M. College of Engineering Technology, Chennai, Proc. pp.50, 2009.
+Vijaya Ramnath. B,  Elanchezhian,C. and Kesavan,R.” Lean manufacturing using Kanban System in Engine valve Machining”, Proceeding of National conference on National Conference on Recent Trends in Manufacturing Technology, Dept. Of Manufacturing Engineering, College of Engineering Guindy, Chennai, Proc. pp.30, 2009.
+Suresh Kumar.K., Vijaya Ramnath. B, Kesavan.R.” Implementation of Lean manufacturing using Value Stream Mapping”, Proceeding of National conference on National Conference on Recent Trends in Manufacturing Technology, Dept. Of Manufacturing Engineering, College of Engineering Guindy, Chennai, Proc. pp.31, 2009.
+Elanchezhian.C., Vijaya Ramnath. B., Kesavan.R.” Implementation of TPM for Improving Machinery Utilization (A case study)”, Proceeding of National conference on National Conference on Technology, Education and Management Scenario in India, NSS College of Engineering, Palakkad, Proc. pp.20,2009.
+Vijaya Ramnath.  B., Elanchezhian,C. and Kesavan,R.” Lean Manufacturing for cycle Time Reduction in an assembly shop”, Proceeding of National conference on National Conference on Technology, Education and Management Scenario in India, NSS College of Engineering, Palakkad, Proc. pp.24,2009.
+Mukesh Kumar.M, Vijaya Ramnath. B, Gajendarn.S, and  Sampath  Kumar. S.    “ Implementation of lean manufacturing in a Two-wheeler industry”, Proceeding of National conference on  RIPE   2010,    Dept. of Production Technology, M.I.T. Campus, Anna University,  Chennai,     Proc. pp.G33-G36, 2010.  
+Karthikeyan.K, Vijaya Ramnath. B, Gajendarn.S, and  Sampath Kumar.S.  “Inventory reduction using analytic hierarchy process in an automotive industry”,   Proceeding of National conference on RIPE 2010, Dept. of Production Technology, M.I.T. Campus, Anna University,  Chennai, Proc. pp.G25- G28, 2010.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Implementation of SMED technique for productivity improvement of an assembly line” Proceeding of National conference on AIMMMS’12 held at Sri Sairam Engg. College, Chennai on 5.4.2012.
+Dr. B. Vijaya Ramnath. B,” Implementation of MCDM model for assessing suitability of JIT manufacturing”  Proceeding of National conference on AIMMMS’12 held at Sri Sairam Engg. College, Chennai on 5.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian,” Implementation of lean SMED concept automotive industry for reducing rework” Proceeding of National conference on AIMMMS’12 held at Sri Sairam Engg. College,  Chennai on 5.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Experimental Investigation on Four Stroke Engine Using Kapok Methyl Ester” Proceeding of National conference on AIMMMS’12 held at Sri Sairam Engg. College, Chennai on 5.4.2012.
+Dr. B. Vijaya Ramnath. B “Productivity improvement through ECRS Methodology” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Application of Automation in Chopping Machine” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Implementing Lean Manufacturing principles to develop an optimal assembly line” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012
+Dr. B. Vijaya Ramnath. B ,G.Ramakrishnan  and Dr.Elanchezhian “Applying Single Minute Exchange of Die Concept in design of Fixture” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B “Procedure in Designing Kits for establishing Kitting Assembly Line” in NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Design and development of an Hydraulic Engine Hoist” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B “Automation of Riveting Machine using Pneumatic Controls” Proceeding of National conference on DMTE-2012 held at SKR Engineering College, Chennai on 30.30.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Performance Analysis of Diesel Engine using Kapok Methyl Ester as an alternate fuel” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B and Dr.Elanchezhian “Design and Performance Analysis of Pneumatically Controlled Automated Machine” Proceeding of National conference on NCRTME 2012 held at Vel’s University, Chennai on 11.4.2012.
+Dr. B. Vijaya Ramnath. B, “Performance Analysis of Cup Sand Suspension for Automobiles” Proceeding of National conference on NCRTIME’12, Saveetha University, Chennai on 22.3.2012.
+C.Parswajinan, S.Rajesh, B.Vijaya Ramnath. B, C.Elanchezhian and S.Prabhu,” Experimental investigation on surface characteristics of Nano Iron”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.36, 2013
+Laxman. M, Manickavasagam. V.M,  Venkatraman. K, Vijaya Ramnath. B. and Elanchezhian.C,” Implementation of Productivity Improvement Through SMED Methodology”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College,Chennai. Proc. pp.31, 2013.
+C.Bala Abinesh and B.Vijaya Ramnath. B,” Fabrication & Analysis of Mechanical Behaviour of Polymer Composites”, Proceedings of National Conference on NCAME -2013, Dept.of Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.29, 2013.
+Prabhu Mani Rathinam. S,Venkataraman. K and Vijaya Ramnath  B,” Neural Network based Concept Selection Process ”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.26, 2013.
+
+E.Vetre Selvan, K.Venkataraman and B.Vijaya Ramnath. B,” Fuzzy Logic Based Concept Selection Process”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.24, 2013.
+K.Venkataraman and B.Vijaya Ramnath. B,” Implementation of Lean Manufacturing System:Case Study”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.23, 2013.
+
+S.P.Saikeerthi,Rayid Muneer,R.Vithyasagar,J.Jenish and B.Vijaya Ramnath. B,” Development of Pneumatic Shaper Machine for Aluminium Material”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.20, 2013.
+P.Krishna Kumar,K.Praveen Kumar,N.Arun Kumar and B.Vijaya Ramnath. B,” Analysing the Strength of Unidirectional Fiber Orientations Under Transverse Static Load”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.18, 2013.
+J.Hemalatha,Dr.C. Elanchezhian and B.Vijaya Ramnath. B,” Study of  Glass and Carbon Fiber Reinforced Composites at Varying Strain rates”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.11, 2013.
+S.S.Surendar, V.Pandyaraj  and  B.Vijaya Ramnath. B,” Comparison of assembled L3-L4 Intact model from Defected model of Lumbar Spine”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.09, 2013.
+M.Sathish Kumar, Dr.C.Elanchezhian and B.Vijaya Ramnath. B,” Experimental Investigation of  Tensile and Stiffness Behaviour of Notched Weft Knitted Glass Fiber Composite Plates with Variable Thickness”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.08, 2013.
+K.Sampath Raj, M.Ramesh and B.Vijaya Ramnath. B,” Effect of Mechanical Characteristics of Sisal/Jute Fiber Uni-Directionally Reinforced with Polyester Composite”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.06, 2013.
+D. Manoj Durai, K.Venkataraman and B.Vijaya Ramnath. B,” Design of Air Suspension for Automotive Passenger Vehicle”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.04, 2013.
+Kannappan. S, Thurai Murugan, Vinoth Selva Bruce and B.Vijaya Ramnath. B,”Experimental Investigation on effect of Square Block in Heat Transfer Enhancement Through a Rectangular Channel”, Proceedings of National Conference on NCAME -2013, Dept.of  Mechanical Engineering, Sri Sairam Engineering College, Chennai. Proc. pp.43, 2013.
+Vetre Selvan .E,Venkataraman. K and Vijaya Ramnath. B,” Implementation of Fuzzy Logic in Concept Screening Process”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.66, 2013.
+Sathish. M,  Manickavasagam. V.M,  and Vijaya Ramnath  B,”Optimization of WIP using Genetic Algorithm for Process Control Application”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.64, 2013.
+Laxman. M, Manickavasagam. V.M,  Venkatraman. K,  Elanchezhian. C and Vijaya Ramnath. B. ” Productivity Improvement Through ECRS Methodology”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.63, 2013.
+Hemalatha. J, Elanchezhian .C and Vijaya Ramnath. B,” Investigation of Glass and Carbon Fiber Reinforced Composites at Varying Strain rates”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.63, 2013.
+Gladwin Immanuel. R and Vijaya Ramnath.  B,” Investigation of Mechanical Behaviour of  Al2O3-Sic Reinforced Aluminium Alloy Matrix Composites by Stir Casting Technique”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.62, 2013.
+Prabhu Mani Rathinam. S,Venkataraman. K and Vijaya Ramnath. B. B,” Optimizating Selection Process Using Artificial Neural Network”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.62, 2013.
+Bala Abinesh. C and Vijaya Ramnath.  B,” Analysis of Mechanical Behaviour of Polymer Composites by Arcan Fixture”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.61, 2013.
+Manoj Durai. D,Venkataraman. K and Vijaya Ramnath. B,” Optimization of Single leaf Suspension for Light Commercial Vehicle”, Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.56, 2013.
+Surendar.S.S, Pandyaraj .V and Vijaya Ramnath. B,” Finite Element Model of L3-L4 Vertebra of Lumbar Spine in a Human Body”,Proceedings of National Conference on ETDM -2013, Dept.of  Mechanical Engineering, Saveetha Engineering College, Chennai. Proc. pp.26, 2013.
+Hemalatha. J, Elanchezhian .C and Vijaya Ramnath. B,” Mechanical Behavior of Glass and Carbon Fiber Reinforced Composites at Varying Strain rates and Temperatures”,Proceedings of National Conference on RAMM-2013, Dept.of  Production Engineering, Velammal Engineering College, Chennai. Proc. pp .1, 2013.
+B.Mani Rathinam,C. Mathivanan @ Gomathi ,B. Vijaya Ramnath. B ,C. Elanchezhian,” predicting mechanical properties of dissimilar aluminium alloy by mathematical model in friction stir welds”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+J.Jenish, V.M.Manickavasagam, B.Vijaya Ramnath. B,” Evaluation Of Natural Fiber Composite Behavior For   Mechanical And Moisture Test “, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014
+B. Vijaya Ramnath. B, C. Elanchezhian , RM. Annamalai, S. Aravind, G. Arjun,” Flexural strength of hybrid metal matrix composite (Al-Al2O3-SiC) “,Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal,Proc.pp.XXX,2014
+P.Krishnakumar,B.Vijaya Ramanath , C.Elanchezhian,” Fabrication and Investigation of Mechanical Performance of Polymer Based Golf Shaft”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+
+K.Praveen Kumar, C. Elanchezhian, B. Vijaya Ramnath. B,” Estimation Of Physical, Mechanical, Morphological and Water Absorption Properties of Wood Flour Filled Polypropylene Composite”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+
+N.Arun kumar ,C. Elanchezhian ,B.Vijaya Ramnath. B,” Investigation of Process Parameters of Friction Stir Welded AA7075 Aluminium Alloys”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+
+L.Vinoth Selva Bruce, K. Venkataraman , B.Vijaya Ramnath. B,” Application Of Analytic Network Process In Lean Production System Justification”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+S.P.Saikeerthi, B.Vijaya Ramnath. B, C.Elanchezhian,” Experimental Evaluation of The Mechanical Properties of Aluminium 6061- B4c-Sic Composite”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+
+Vijaya Ramnath. B, Elanchezhian .C , S.P.Saikeerthi ,”Fabrication And Characteristics of- B4c-Sic Reinforced Aluminium Alloy(6061) Matrix Composites By Stir Casting Technique” Velammal Engineering College/ ERA-2014, Proc. pp.20, 2014.
+
+C.Elanchezhian, B.Vijaya Ramnath. B , K. Praveen Kumar, “Estimation of Mechanical And Water Absorption Properties of Wood Flour Filled Polypropylene Composite” Velammal Engineering College/ ERA-2014, Proc. pp.19, 2014.
+
+B.Vijaya Ramnath. B, C.Elanchezhian, P Krishnakumar, “Fabrication and Investigation of Mechanical Performance of Polypropylene and Glass Fiber Based Golf Shaft” Velammal Engineering College/ ERA-2014, Proc. pp.18, 2014.
+B.Vijaya Ramnath. B, K. Venkataraman, L Vinoth Selva Bruce, “Analytic Network Process Model  For The Justification of Lean  Manufacturing System”Velammal Engineering College/ ERA-2014, Proc. pp.17, 2014.
+B.Vijaya Ramnath. B , V.M.Manickavasagam, J Jenish,” Estimation of Mechanical And Moisture Behavior  of Natural Fiber composite” Velammal Engineering College/ ERA-2014, Proc. pp.23, 2014.
+Vijaya Ramnath. B. B, Elanchezhian .C , S.P.Saikeerthi, “Characterization of Hybrid Silicon Carbide And Boron Carbide Particles-Reinforced Aluminum Alloy(6061) Composites” Saveetha Engineering College/ETDTM-14,Proc. pp.19, 2014.
+
+C.Elanchezhian, B.Vijaya Ramnath. B ,K.Praveen Kumar, “Characterization of Mechanical And Water Absorption Behaviour of Wood Plastic Composite” Saveetha Engineering College/ETDTM-14,Proc. pp.18, 2014.
+
+B.Vijaya Ramnath. B, C.Elanchezhian, P Krishnakumar,” Investigation on Mechanical Behaviour of Polypropylene And Glass Fiber Based Golf Shaft” Saveetha Engineering College/ETDTM-14,Proc. pp.17, 2014.
+B.Vijaya Ramnath. B, K. Venkataraman, S.Kannappan, “Selection of Suitable Manufacturing System Using AHP Model” Saveetha Engineering College/ETDTM-14,Proc. pp.17, 2014.
+B.Vijaya Ramnath. B, V.M.Manickavasagam, J Jenish, “Evaluation of Mechanical And Moisture Behaviour of Natural Fiber Composite” Saveetha Engineering College/ETDTM-14,Proc. pp.16, 2014.
+
+C.Elanchezhian, B.Vijaya Ramnath. B, N.Arun Kumar, “Influences of Different Tool Pin Profile And Welding Speed Formation Of Fsw Process By Using AA7075 Aluminium Alloys” Saveetha Engineering College/ETDTM-14”,Proc. pp.16, 2014.
+
+B.Vijaya Ramnath. B, K. Venkataraman, L Vinoth Selva Bruce,, “Selection of Suitable Manufacturing System Using ANP Model” Saveetha Engineering College/ETDTM-14, Proc. pp.20, 2014.
+
+S.Kannappan, K. Venkataraman and B.Vijaya Ramnath. B,” Application of Analytic Hierarchy Process in Lean Production System Justification”, Proceedings of AICTE Sponsored National Conference on NCETMESD-2014, Dept. of  Mechanical Engineering, Rajiv Gandhi Memorial College of Engg. and Technology, Nandyal, Proc. pp.XXX, 2014.
+
+Jai Vignesh.M , and Vijaya Ramnath.  B, ” Mechanical Investigation of LM 25 Aluminium Alloy-Alumina-Boron Carbide Metal Matrix Composites”, Proceedings of Recent Advances in Manufacturing-2014, Dept. of  Mechanical Engineering, Sardar Vallabhai National Institute of Technology, Surat, Proc. pp.126-131, 2014.
+
+A.Dhanalakshmi, A.Rajendra Prasad ,B.Vijayaramnath S.Hemanth Kumar,  G.Hemanth Raagavendiran, G.Saravanan , R.Vimalathithan, “Generation of Electricity from Air condition Exhaust Radiation”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+S. Rajesh,   B. Vijaya Ramnath. B,   S.Vivek, M.Hari Prasadh, M.Kesavan, “Review On Testing Of Polymer Fasteners”, Proceedings of National Conference on ETDTM'16, Dept.of Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+ Nagaraja Krishnan P,Rohit R ,B. Vijaya Ramnath. B, C.Elanchezhian, “Prediction of compression behavior of polymer composite golf shaft”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+
+78 . T.Babu , Anil Kumar R, Arumugam G,Chandru H, Jagathala Prathapan P, “Design and Fabrication of Mobile Crane with Pallet Truck”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+            79.  S. Rajesh,B. Vijaya Ramnath. B, C.Elanchezhian K.Yuvaraj,R.Samsen Daniel,V.Varun 
+              Kalyanaraman, “A Review On Kevlar Composites Using Abrasive Jet Machining”, Proceedings
+              of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering
+             college, Chennai. Proc. pp., 2016.
+
+80. Dhanalakshmi M,  Vijaya Ramnath. B B, Saleem A, . Aravind S, Giridharan B, Ezhilseralathan L, “Design and performance analysis of a three way catalytic converter (Al-Rh-Al13Fe4 catalyst)”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+81.  Venkataraman.K, Vijaya Ramnath. B.B, Poovarasan.R, Abishek.N, Deshik Sandeep.S, “A review of implementation of Lean Production System using Multi Criteria Decision Making (MCDM) Model”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+82 .V.M.Manickavasagam, Dr.B.Vijaya Ramnath. B, Dr.C.Elanchezhian, Kathir Kishan.K, Rohit.B.K, Vignesh.S, Dinesh Riju, “Fabrication And Evaluation Of Mechanical Properties Of Green Composites For Automotive Applications”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+83. C. Parswajinan, Dr. B. Vijayaramnath, Dr.C.Elanchezhian, Syed Mohamed Buhari A S, Muthukumaaran C, Riyaz Ahmed A, “A review on advanced multi-optimization methods used for powder metallurgy process”, Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+84. C. Parswajinan, Dr. B. Vijaya Ramnath. B, B. Balaguru, RP. Pradeep Kumar, S. Akilesh, R. Arvind Srinivas, “Design and fabrication of fixture for powder metallurgy die “,Proceedings of National Conference on ETDTM'16, Dept.of  Mechanical Engineering, Saveetha Engineering college, Chennai. Proc. pp., 2016.
+
+85. S.Rajesh, B. Vijaya Ramnath. B, “Investigation on Influence of Resin on Tensile Behaviour of Glass fiber- SiC Polymer Reinforced Composites”,  National Conference on Recent Advancement in Mechanical Sciences”, held at St. Peter’s Institute of Higher Education and Research, on 22nd March 2018.
+
+86. Obuliei Praveen.K, Paveen.K.M, S.Rajesh, B.Vijaya Ramnath. B , C.Elanchezhian Experimental investigation of Kevlar fiber for brake pad lining applications, “National Conference on Recent Development in Automobile and Mechanical Engineering(RDAME'19), March 2019, Easwari Engineering College, Chennai.
+
+
+
+
+18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+19
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+20
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+21
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
